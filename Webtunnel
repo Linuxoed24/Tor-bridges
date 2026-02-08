@@ -1,0 +1,4 @@
+webtunnel [2001:db8:9e1a:414a:6386:1721:6e09:cbaf]:443 1B6EBD6C1D5438C4AEE8D1C903F58754FE11E1BD url=https://www2.ruhnama.net/VsCk1XCZv5noySVy1CERKqkx ver=0.0.3
+webtunnel [2001:db8:7d7e:5c34:4932:94e9:5b9c:b18]:443 9B767D92234120095842556EBD293E177376FF6F url=https://freedom.k1ngcrypt.com/54F57atQKoNHa7bdv8IFMIVkelLmE0 ver=0.0.3
+webtunnel [2001:db8:f6ca:9cf:8c4a:1f6e:df32:de35]:443 2AF17B75F61E3137D878E7F4D0144EAC23F89B18 url=https://yourdomain/SECRET_PATH ver=0.0.3
+webtunnel [2001:db8:7afc:ecca:ac6e:f4b2:f1ed:4bdf]:443 55B0DE5A73E0E16587478FF6FFC6422D681F331B url=https://prod.nexusocean.link ver=0.0.3
