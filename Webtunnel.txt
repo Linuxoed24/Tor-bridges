@@ -1,4 +1,5 @@
-webtunnel [2001:db8:9e1a:414a:6386:1721:6e09:cbaf]:443 1B6EBD6C1D5438C4AEE8D1C903F58754FE11E1BD url=https://www2.ruhnama.net/VsCk1XCZv5noySVy1CERKqkx ver=0.0.3
-webtunnel [2001:db8:7d7e:5c34:4932:94e9:5b9c:b18]:443 9B767D92234120095842556EBD293E177376FF6F url=https://freedom.k1ngcrypt.com/54F57atQKoNHa7bdv8IFMIVkelLmE0 ver=0.0.3
-webtunnel [2001:db8:f6ca:9cf:8c4a:1f6e:df32:de35]:443 2AF17B75F61E3137D878E7F4D0144EAC23F89B18 url=https://yourdomain/SECRET_PATH ver=0.0.3
-webtunnel [2001:db8:7afc:ecca:ac6e:f4b2:f1ed:4bdf]:443 55B0DE5A73E0E16587478FF6FFC6422D681F331B url=https://prod.nexusocean.link ver=0.0.3
+
+webtunnel [2001:db8:cf6:ce7:c7fc:5a42:72d5:8c8b]:443 D0A1F802127A925F47A7C9713F17A9E1D1292E54 url=https://cdn-131.airstrip1.net/4c5d6e7f8g9h0i1j2k3l4m5n ver=0.0.2
+webtunnel [2001:db8:db2:a8ae:94e7:8ec1:3e92:e63f]:443 B29E8F84025703E060D1A1AC69C2332D771BD2B6 url=https://lee.nd-ai.de/b0153c441eef06cbdd84d071897459e1789b347758fe282a99b4088daf154a1a ver=0.0.3
+webtunnel [2001:db8:1ecc:edad:a642:10d8:adc1:c886]:443 C2176476CDD39DFAB550BBC94E1DF3980398E5FC url=https://mstdn.plus/Lohguu6eequaethu ver=0.0.2
+webtunnel [2001:db8:f765:be98:4d81:b8cb:fadc:2bc6]:443 58A23BB757C3FDDBAA0E3CA5E631B7225A87F852 url=https://redlib.005184.xyz/wlDwrKzwL3J43jiDCjT0Mb0z ver=0.0.3
